@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tisi: программа для&nbsp;стоматологии, где ничего не&nbsp;теряется</title>
+  <meta name="description" content="Запись, зубная формула, медкарта и деньги клиники в одной системе. Бесплатный перенос базы, запуск за день, без доплат за модули. Набираем клиники-пилоты в Казахстане.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ ШАПКА ============ -->
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a href="#top" class="logo" aria-label="Tisi — на главную">
+      <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3C5 3 3 5 3 8c0 2.2.9 3.5 1.5 5.2.6 1.8.8 3.8 1.4 5.6.4 1.3 1 2.2 1.9 2.2 1.2 0 1.5-1.6 1.8-3.2.3-1.5.6-3 2.4-3s2.1 1.5 2.4 3c.3 1.6.6 3.2 1.8 3.2.9 0 1.5-.9 1.9-2.2.6-1.8.8-3.8 1.4-5.6C20.1 11.5 21 10.2 21 8c0-3-2-5-4.5-5-1.9 0-3 1-4.5 1S9.4 3 7.5 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      Tisi
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <a href="#product">Как работает</a>
+      <a href="#chart">Зубная формула</a>
+      <a href="#ai">ИИ</a>
+      <a href="#pricing">Цены</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a href="#pilot" class="btn btn--dark">Стать клиникой-пилотом</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ ГЕРОЙ ============ -->
+<section class="hero">
+  <div class="wrap hero__inner">
+    <img class="hero__tooth-small float" src="assets/img/tooth-white.webp" alt="" width="1003" height="1338">
+    <p class="hero__kicker reveal">Для&nbsp;частных стоматологий Казахстана</p>
+    <h1 class="hero__title reveal">Клиника, в&nbsp;которой ничего не&nbsp;теряется</h1>
+    <p class="hero__sub reveal" style="--d:.08s">Ни&nbsp;запись, ни&nbsp;снимок, ни&nbsp;оплата. Расписание, зубная формула, медкарта и&nbsp;касса в&nbsp;одной программе. Тетрадь, Excel и&nbsp;личный WhatsApp администратора можно убрать в&nbsp;ящик.</p>
+    <div class="hero__cta reveal" style="--d:.14s">
+      <a href="#pilot" class="btn btn--dark btn--lg">Стать клиникой-пилотом</a>
+      <a href="#product" class="btn btn--ghost btn--lg">Посмотреть, как работает</a>
+    </div>
+
+    <div class="hero__stage">
+      <article class="card card--float hero__card-left reveal" style="--d:.2s">
+        <h3>Пилот для первых клиник</h3>
+        <p>−50% на&nbsp;6&nbsp;месяцев и&nbsp;перенос базы пациентов за&nbsp;наш счёт</p>
+        <div class="hero__card-foot">
+          <span>Берём шесть клиник</span>
+          <a href="#pilot" class="chip-btn">Подробнее</a>
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+        </div>
+      </article>
+
+      <img class="hero__tooth-main" src="assets/img/tooth-glass.webp" alt="Стеклянная 3D-модель зуба на подставке" width="1600" height="493">
+
+      <article class="card card--float hero__card-right reveal" style="--d:.3s">
+        <h3>Кресло 1 · вторник</h3>
+        <ul class="schedule">
+          <li><b>09:30</b> Осмотр · Ахметов А.</li>
+          <li><b>10:15</b> Пломба 36 · Ким Т.</li>
+          <li class="is-now"><b>11:00</b> Чистка · Садыкова Д.</li>
+          <li><b>12:30</b> Удаление 48 · Ли В.</li>
+          <li><b>14:00</b> Коронка 26 · Омаров Е.</li>
+          <li class="is-free"><b>15:30</b> свободно</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ПОЛОСА ОБЕЩАНИЙ ============ -->
+<section class="facts" aria-label="Условия">
+  <div class="wrap facts__inner">
+    <div class="fact"><span class="fact__badge">0 ₸</span><span>Перенос базы<br><small>из Excel или другой программы</small></span></div>
+    <div class="fact"><span class="fact__badge">1</span><span>День на запуск<br><small>и час на обучение</small></span></div>
+    <div class="fact"><span class="fact__badge">14</span><span>Дней бесплатно<br><small>можно рядом со&nbsp;старой программой</small></span></div>
+    <div class="fact"><span class="fact__badge">∑</span><span>Без доплат<br><small>за модули и опции</small></span></div>
+    <div class="fact"><span class="fact__badge">↓</span><span>Данные ваши<br><small>заберёте в&nbsp;любой момент</small></span></div>
+  </div>
+</section>
+
+<!-- ============ ЗНАКОМО? ============ -->
+<section class="section pains">
+  <div class="wrap">
+    <h2 class="h-xl h-center reveal">Знакомо?</h2>
+    <p class="lead lead--center reveal">Обычно деньги теряются не&nbsp;в&nbsp;кресле. Они теряются где-то&nbsp;между звонком, приёмом и&nbsp;кассой.</p>
+    <div class="pains__grid">
+      <article class="pain reveal">
+        <p class="pain__quote">«Пациент не&nbsp;пришёл, а&nbsp;мы&nbsp;узнали, когда кресло уже час простояло»</p>
+        <p class="pain__fix"><span>В Tisi</span> пациенту накануне приходит напоминание. Кто не&nbsp;ответил, видно с&nbsp;утра, и&nbsp;на&nbsp;его время ещё можно кого-то&nbsp;записать.</p>
+      </article>
+      <article class="pain reveal" style="--d:.08s">
+        <p class="pain__quote">«Пломбу поставили, а&nbsp;в&nbsp;счёт её&nbsp;не&nbsp;внесли. Никто и&nbsp;не&nbsp;заметил»</p>
+        <p class="pain__fix"><span>В Tisi</span> что&nbsp;врач отметил на&nbsp;зубе, само попадает в&nbsp;счёт. Долг видно и&nbsp;в&nbsp;карточке пациента, и&nbsp;в&nbsp;общем списке.</p>
+      </article>
+      <article class="pain reveal" style="--d:.16s">
+        <p class="pain__quote">«Где снимок 36-го? И&nbsp;что мы&nbsp;там лечили в&nbsp;марте?»</p>
+        <p class="pain__fix"><span>В Tisi</span> у&nbsp;каждого зуба своя история по&nbsp;датам. Снимок открывается кликом по&nbsp;зубу.</p>
+      </article>
+      <article class="pain reveal" style="--d:.24s">
+        <p class="pain__quote">«Чтобы понять выручку и&nbsp;долги, нужен вечер с&nbsp;Excel»</p>
+        <p class="pain__fix"><span>В Tisi</span> выручка, загрузка кресел и&nbsp;должники на&nbsp;одном экране. С&nbsp;телефона тоже.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ПРОДУКТ ============ -->
+<section id="product" class="section">
+  <div class="wrap">
+    <div class="panel panel--grey">
+      <div class="product__head">
+        <div class="product__video reveal">
+          <img src="assets/screens/02-dashboard.png" alt="Дашборд Tisi: лента дня по креслам и следующий пациент" loading="lazy">
+          <span class="shot-label">Так выглядит утро: кто сегодня придёт и&nbsp;к&nbsp;кому</span>
+        </div>
+        <div class="reveal" style="--d:.1s">
+          <h2 class="h-xl">Одна программа вместо пяти</h2>
+          <p class="lead">Пациент позвонил, пришёл, полечился, заплатил и&nbsp;записался на&nbsp;следующий раз. Всё это&nbsp;остаётся в&nbsp;одной карточке. Администратор, врач и&nbsp;владелец работают в&nbsp;одной программе, просто у&nbsp;каждого свой экран и&nbsp;свои права.</p>
+          <p class="lead lead--small">Чтобы начать, хватает часа обучения.</p>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Разделы продукта">
+        <button role="tab" aria-selected="true" data-tab="calendar">Расписание</button>
+        <button role="tab" aria-selected="false" data-tab="patients">Пациенты</button>
+        <button role="tab" aria-selected="false" data-tab="chart">Формула</button>
+        <button role="tab" aria-selected="false" data-tab="records">Медзаписи</button>
+        <button role="tab" aria-selected="false" data-tab="print">Печать</button>
+      </div>
+      <p class="tab-caption" aria-live="polite">
+        <span data-cap="calendar">Пациент звонит, и&nbsp;вы&nbsp;за&nbsp;полминуты находите окно у&nbsp;нужного врача. Двоих на&nbsp;одно время записать не&nbsp;получится, программа не&nbsp;даст.</span>
+        <span data-cap="patients" hidden>Ищите как&nbsp;удобно: по&nbsp;фамилии, телефону, номеру карты или ИИН. Долг и&nbsp;следующий визит видны сразу, позвонить можно прямо из&nbsp;списка.</span>
+        <span data-cap="chart" hidden>Врач отмечает зуб и&nbsp;поверхность в&nbsp;пару кликов. Снимок открывается с&nbsp;того же&nbsp;зуба.</span>
+        <span data-cap="records" hidden>Поставили диагноз на&nbsp;зубе, и&nbsp;он&nbsp;уже в&nbsp;медзаписи визита, сразу с&nbsp;кодом МКБ-10.</span>
+        <span data-cap="print" hidden>Формулу можно распечатать или сохранить в&nbsp;PDF, чтобы отдать пациенту или переслать коллеге.</span>
+      </p>
+      <div class="screen">
+        <img data-pane="calendar" src="assets/screens/03-calendar.png" alt="Календарь записи по врачам и креслам" loading="lazy">
+        <img data-pane="patients" src="assets/screens/04-patients-list.png" alt="Список пациентов с долгами и быстрыми действиями" loading="lazy" hidden>
+        <img data-pane="chart" src="assets/screens/12-chart-tooth-xrays.png" alt="Зубная формула со снимком, привязанным к зубу" loading="lazy" hidden>
+        <img data-pane="records" src="assets/screens/20-medical-records.png" alt="Медзаписи с диагнозами МКБ-10" loading="lazy" hidden>
+        <img data-pane="print" src="assets/screens/17-chart-print.png" alt="Печатный лист зубной формулы" loading="lazy" hidden>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card feature reveal">
+          <p class="eyebrow">Администратору</p>
+          <h3>Меньше звонков «вы&nbsp;завтра придёте?»</h3>
+          <p>Календарь по&nbsp;врачам и&nbsp;креслам, статус визита в&nbsp;один клик, поиск пациента с&nbsp;клавиатуры. Подтверждать визит пациент будет сам, ответом на&nbsp;сообщение.</p>
+          <div class="chat">
+            <span class="chat__time">18:00</span>
+            <p class="bubble bubble--out">Айжан, здравствуйте! Ждём вас завтра в&nbsp;10:15 у&nbsp;доктора Садыковой. Если всё в&nbsp;силе, ответьте «1».</p>
+            <span class="chat__time">18:04</span>
+            <p class="bubble bubble--in">1</p>
+            <span class="chat__time">18:04</span>
+            <p class="bubble bubble--out">Спасибо, записали ✓</p>
+          </div>
+        </article>
+        <article class="card feature reveal" style="--d:.1s">
+          <p class="eyebrow">Врачу</p>
+          <h3>Медзапись готова, пока пациент ещё в&nbsp;кресле</h3>
+          <p>Отметили зуб и&nbsp;состояние, и&nbsp;диагноз уже в&nbsp;записи. История зуба и&nbsp;снимки тут же, искать по&nbsp;папкам не&nbsp;придётся.</p>
+          <table class="mini-table">
+            <thead><tr><th>Зуб</th><th>Код</th><th>Диагноз</th></tr></thead>
+            <tbody><tr><td>36 O D</td><td>K02.1</td><td>Кариес дентина</td></tr><tr><td>14 D</td><td>K02.0</td><td>Кариес эмали</td></tr><tr><td>26</td><td>K04.5</td><td>Периодонтит</td></tr></tbody>
+          </table>
+        </article>
+        <article class="card feature reveal" style="--d:.2s">
+          <p class="eyebrow">Владельцу</p>
+          <h3>Видно, куда уходят деньги</h3>
+          <p>Сделанная работа попадает в&nbsp;счёт, должников видно сразу. Загрузку кресел и&nbsp;действия сотрудников можно посмотреть с&nbsp;телефона.</p>
+          <div class="bars bars--box" aria-hidden="true"><i style="--h:18%"></i><i style="--h:28%"></i><i style="--h:36%"></i><i style="--h:44%"></i><i style="--h:52%"></i><i style="--h:64%"></i><i style="--h:76%"></i><i style="--h:90%"></i></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗУБНАЯ ФОРМУЛА ============ -->
+<section id="chart" class="section section--center">
+  <div class="wrap">
+    <p class="kicker reveal">Главное для&nbsp;врача</p>
+    <h2 class="h-xxl reveal">зубная формула</h2>
+    <p class="lead lead--center reveal">Здесь вся история рта пациента: что&nbsp;было до&nbsp;вас, что&nbsp;запланировали и&nbsp;что&nbsp;уже сделали у&nbsp;вас. Отметку нельзя тихо удалить, её можно только отменить с&nbsp;указанием причины. Если пациент когда-нибудь станет спорить, это&nbsp;вас защитит.</p>
+    <img class="crown float" src="assets/img/tooth-crown.webp" alt="3D-модель зуба с коронкой" width="1600" height="622" loading="lazy">
+    <div class="chart-points">
+      <div class="point reveal"><b>Формула на&nbsp;любую дату</b><span>Выберите дату и&nbsp;посмотрите, каким был рот пациента тогда и&nbsp;что&nbsp;поменялось с&nbsp;тех пор</span></div>
+      <div class="point reveal" style="--d:.1s"><b>Было · План · Сделано</b><span>Сразу понятно, что&nbsp;ещё лечить и&nbsp;за&nbsp;что&nbsp;выставить счёт</span></div>
+      <div class="point reveal" style="--d:.2s"><b>Дети и&nbsp;ортопедия</b><span>Есть молочный и&nbsp;смешанный прикус. Мост отмечается целиком, одной конструкцией</span></div>
+      <div class="point reveal" style="--d:.3s"><b>Снимок на&nbsp;зубе</b><span>Прицельный снимок, ОПТГ или фото хранятся у&nbsp;конкретного зуба</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ РЕЗУЛЬТАТ ============ -->
+<section id="benefits" class="section section--blue">
+  <div class="wrap">
+    <h2 class="h-xl h-center reveal">Что&nbsp;изменится в&nbsp;клинике</h2>
+    <div class="benefits">
+      <article class="card benefit reveal">
+        <svg viewBox="0 0 24 24" class="ico ico--accent" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+        <p class="benefit__tag">Выручка</p>
+        <h3>Услуги не&nbsp;теряются</h3>
+        <p class="benefit__text">Всё, что&nbsp;сделали, попадает в&nbsp;счёт</p>
+        <span class="num">(01)</span>
+      </article>
+      <article class="card benefit reveal" style="--d:.08s">
+        <svg viewBox="0 0 24 24" class="ico ico--accent" aria-hidden="true"><path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m9 15 2 2 4-4"/></svg>
+        <p class="benefit__tag">Расписание</p>
+        <h3>Меньше пустых кресел</h3>
+        <p class="benefit__text">Кто не&nbsp;подтвердил визит, видно заранее</p>
+        <span class="num">(02)</span>
+      </article>
+      <article class="card benefit reveal" style="--d:.16s">
+        <svg viewBox="0 0 24 24" class="ico ico--accent" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <p class="benefit__tag">Время</p>
+        <h3>Отчёт за&nbsp;пару минут</h3>
+        <p class="benefit__text">Цифры считаются сами, Excel больше не&nbsp;нужен</p>
+        <span class="num">(03)</span>
+      </article>
+      <article class="card benefit reveal" style="--d:.24s">
+        <svg viewBox="0 0 24 24" class="ico ico--accent" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <p class="benefit__tag">Спокойствие</p>
+        <h3>Всё записано</h3>
+        <p class="benefit__text">Видно, кто, что&nbsp;и&nbsp;когда менял</p>
+        <span class="num">(04)</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ДЛЯ КОГО ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="panel panel--grey who">
+      <div class="reveal">
+        <h2 class="h-xl">Для&nbsp;клиник на&nbsp;1–10 кресел</h2>
+        <p class="lead">Мы&nbsp;делали Tisi для&nbsp;владельца, который сам лечит и&nbsp;сам считает деньги. Для&nbsp;администратора, у&nbsp;которого сто звонков в&nbsp;день. И&nbsp;для&nbsp;врача, которому некогда писать.</p>
+        <ul class="checks">
+          <li>Работает в&nbsp;браузере на&nbsp;компьютере, планшете и&nbsp;телефоне. Ничего устанавливать не&nbsp;нужно</li>
+          <li>Тенге, ИИН и&nbsp;казахстанские номера работают сразу</li>
+          <li>У&nbsp;владельца, администратора и&nbsp;врача свои права</li>
+        </ul>
+        <a href="#apply" class="btn btn--dark">Хочу посмотреть</a>
+      </div>
+      <div class="phone reveal" style="--d:.15s">
+        <img src="assets/screens/23-mobile-chart-quadrants.png" alt="Зубная формула на телефоне по квадрантам" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ТЁМНЫЙ БЛОК: ВРАЧ ============ -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="panel panel--teal">
+      <div class="teal__grid">
+        <div class="reveal">
+          <span class="tag">Для врача</span>
+          <h2 class="h-xl h-xl--light">Поставили диагноз на&nbsp;зубе, и&nbsp;медзапись уже заполнена</h2>
+          <p class="lead lead--light">Нажали на&nbsp;зуб, выбрали «кариес» и&nbsp;код МКБ-10. Строка диагноза сама появилась в&nbsp;записи визита, и&nbsp;переписывать «K02.1, зуб 37» в&nbsp;карту второй раз&nbsp;не&nbsp;нужно. Подписанную запись поменять нельзя. Исправить можно только с&nbsp;причиной, и&nbsp;это&nbsp;останется в&nbsp;истории.</p>
+          <a href="#chart" class="btn btn--light">Как устроена формула</a>
+        </div>
+        <div class="teal__shot reveal" style="--d:.15s">
+          <img src="assets/screens/18-chart-mixed-child.png" alt="Смешанный прикус ребёнка на зубной формуле" loading="lazy">
+        </div>
+      </div>
+      <div class="teal__cards">
+        <article class="card"><h3>Детский приём</h3><p>Прикус подбирается по&nbsp;возрасту ребёнка, молочные зубы стоят под постоянными. Детскую формулу больше не&nbsp;нужно рисовать от&nbsp;руки.</p></article>
+        <article class="card"><h3>Разговор с&nbsp;пациентом</h3><p>Цветную схему пациенту понять проще, чем объяснения. Он&nbsp;сам видит, что&nbsp;надо лечить и&nbsp;что&nbsp;уже сделано, и&nbsp;легче соглашается на&nbsp;план.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЧЁРНЫЕ КАРТЫ С 3D ============ -->
+<section class="section">
+  <div class="wrap secret">
+    <div class="reveal">
+      <h2 class="h-md">Администрирование и&nbsp;медицина в&nbsp;одной базе</h2>
+      <p class="muted">Обычно запись и&nbsp;касса ведутся в&nbsp;одной программе, а&nbsp;медицина в&nbsp;другой или вообще на&nbsp;бумаге. Из-за&nbsp;этого всё вводят дважды, ошибаются и&nbsp;теряют деньги. В&nbsp;Tisi формула, план, запись, медзапись и&nbsp;счёт связаны между собой.</p>
+      <a href="#product" class="btn btn--dark">Как это выглядит</a>
+    </div>
+    <article class="dark-card reveal" style="--d:.1s">
+      <h3>Управление<br>клиникой</h3>
+      <img src="assets/img/shapes-cube.jpg" alt="" loading="lazy">
+    </article>
+    <article class="dark-card reveal" style="--d:.2s">
+      <h3>Медицинская<br>карта</h3>
+      <img src="assets/img/shapes-glass.jpg" alt="" loading="lazy">
+    </article>
+  </div>
+</section>
+
+<!-- ============ ИИ ============ -->
+<section id="ai" class="section">
+  <div class="wrap">
+    <div class="panel ai">
+      <div class="ai__head reveal">
+        <span class="tag tag--ai">ИИ в Tisi</span>
+        <h2 class="h-xl h-xl--light">Врач диктует, ИИ записывает. А&nbsp;владельцу ИИ показывает, где теряются деньги.</h2>
+        <p class="lead lead--light">В&nbsp;Tisi два&nbsp;ИИ-помощника. Первый пишет медзапись за&nbsp;врача. Второй раз&nbsp;в&nbsp;неделю разбирает цифры клиники и&nbsp;подсказывает владельцу, где уходит выручка.</p>
+      </div>
+
+      <div class="ai__grid">
+        <article class="ai-card reveal">
+          <p class="ai-card__who">ИИ для врача</p>
+          <h3>Медзапись голосом, без&nbsp;клавиатуры</h3>
+          <div class="dictation" aria-label="Пример диктовки">
+            <p class="dictation__voice"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>«Боль от&nbsp;холодного в&nbsp;тридцать шестом, кариес дентина, ультракаин 1,7, пломба световая, две поверхности»</p>
+            <div class="dictation__result">
+              <p><b>Жалобы</b> Боль от&nbsp;холодного, зуб 36</p>
+              <p><b>Диагноз</b> K02.1 Кариес дентина · 36 O D</p>
+              <p><b>Лечение</b> Анестезия Ultracain 1,7 мл · пломба светового отверждения</p>
+              <p><b>В счёт</b> Пломба, 2 поверхности · Анестезия</p>
+            </div>
+          </div>
+          <ul class="ai-list">
+            <li>Сам разносит сказанное по&nbsp;полям медзаписи и&nbsp;отмечает зуб на&nbsp;формуле</li>
+            <li>Понимает, когда русский мешается с&nbsp;казахским, и&nbsp;знает профессиональные словечки</li>
+            <li>Подсказывает код МКБ-10 и&nbsp;что&nbsp;внести в&nbsp;счёт, чтобы ничего не&nbsp;забыли</li>
+            <li>Перед приёмом коротко напомнит: что&nbsp;делали в&nbsp;прошлый раз, что&nbsp;осталось, аллергии, долг</li>
+          </ul>
+        </article>
+
+        <article class="ai-card reveal" style="--d:.12s">
+          <p class="ai-card__who">ИИ для владельца</p>
+          <h3>Раз&nbsp;в&nbsp;неделю: где клиника недозаработала</h3>
+          <div class="digest" aria-label="Пример еженедельной сводки">
+            <p class="digest__from">Tisi · понедельник, 09:00</p>
+            <p>Выручка за&nbsp;неделю <b>−12%</b>. В&nbsp;основном из-за&nbsp;9 неявок у&nbsp;одного врача по&nbsp;четвергам.</p>
+            <p><b>14 пациентов</b> согласились на&nbsp;лечение, но&nbsp;так и&nbsp;не&nbsp;записались. Сообщения им уже написаны, отправить?</p>
+            <p>Кресло №3 загружено на&nbsp;<b>54%</b>. В&nbsp;3&nbsp;медзаписях есть услуги, которых нет в&nbsp;счёте.</p>
+            <span class="digest__btn">Отправить пациентам</span>
+          </div>
+          <ul class="ai-list">
+            <li>Находит пациентов, которые согласились на&nbsp;лечение и&nbsp;пропали</li>
+            <li>Замечает услуги без&nbsp;счёта, странные скидки и&nbsp;расхождения в&nbsp;кассе</li>
+            <li>Присылает короткий отчёт в&nbsp;мессенджер, простыми словами</li>
+            <li>Можно просто спросить: «сколько имплантаций сделал каждый врач в&nbsp;октябре?»</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="ai__rules reveal">
+        <div><b>Решает врач</b><span>В&nbsp;медзапись и&nbsp;счёт попадает только то, что&nbsp;врач проверил и&nbsp;подтвердил. Такие записи помечены.</span></div>
+        <div><b>Данные пациентов остаются у&nbsp;вас</b><span>ФИО, ИИН и&nbsp;диагнозы не&nbsp;отправляются во&nbsp;внешние сервисы. Аналитика считает только обезличенные цифры.</span></div>
+        <div><b>Включаете сами</b><span>Пока вы&nbsp;не&nbsp;включите ИИ, он&nbsp;не&nbsp;работает. Все обращения к&nbsp;нему записываются, а&nbsp;учить модели на&nbsp;данных клиник мы&nbsp;не&nbsp;будем.</span></div>
+      </div>
+      <p class="ai__note reveal">Первыми ИИ попробуют клиники-пилоты. С&nbsp;ними мы&nbsp;и&nbsp;будем доводить его до&nbsp;ума.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЧТО ГОТОВО ============ -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="h-xl h-center reveal">Что&nbsp;уже работает, а&nbsp;что&nbsp;ещё делаем</h2>
+    <p class="lead lead--center reveal">Не&nbsp;хотим, чтобы на&nbsp;демо вас что-то&nbsp;удивило. Слева то, что&nbsp;можно попробовать уже сейчас. Справа то, что&nbsp;делаем вместе с&nbsp;первыми клиниками.</p>
+    <div class="status">
+      <div class="status__col reveal">
+        <p class="status__head status__head--now">Работает сейчас</p>
+        <ul>
+          <li>Расписание по&nbsp;врачам и&nbsp;креслам, без двойных записей</li>
+          <li>Карта и&nbsp;список пациентов с&nbsp;поиском по&nbsp;ИИН и&nbsp;телефону</li>
+          <li>Зубная формула: поверхности, корни, мосты, детский прикус</li>
+          <li>История формулы на&nbsp;любую дату</li>
+          <li>Диагноз МКБ-10 с&nbsp;формулы сразу попадает в&nbsp;медзапись</li>
+          <li>Снимки и&nbsp;фото, привязанные к&nbsp;зубу</li>
+          <li>Печать формулы и&nbsp;PDF</li>
+        </ul>
+      </div>
+      <div class="status__col reveal" style="--d:.1s">
+        <p class="status__head status__head--next">Делаем вместе с&nbsp;пилотами</p>
+        <ul>
+          <li>Напоминания и&nbsp;подтверждения визитов в&nbsp;WhatsApp и&nbsp;SMS</li>
+          <li>План лечения в&nbsp;нескольких вариантах со&nbsp;сметой</li>
+          <li>Счета, оплаты Kaspi, долги и&nbsp;депозиты</li>
+          <li>Дашборд владельца: выручка, загрузка, неявки</li>
+          <li>Шаблоны медзаписей и&nbsp;подпись</li>
+          <li>ИИ-помощники для&nbsp;врача и&nbsp;владельца</li>
+          <li>И&nbsp;то, о&nbsp;чём попросите вы. Что&nbsp;делать дальше, решаем вместе с&nbsp;пилотами</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЦЕНЫ ============ -->
+<section id="pricing" class="section section--blue">
+  <div class="wrap">
+    <h2 class="h-xl h-center reveal">Одна цена, без&nbsp;доплат</h2>
+    <p class="lead lead--center reveal">Никаких платных модулей. Цена зависит только от&nbsp;размера клиники.</p>
+    <div class="plans">
+      <article class="card plan reveal">
+        <p class="plan__name">Start</p>
+        <p class="plan__for">Кабинет на&nbsp;1–2 кресла</p>
+        <p class="plan__price">14 900 ₸<small>/мес</small></p>
+        <ul><li>До 2 врачей</li><li>Администраторов сколько угодно</li><li>20 ГБ под снимки</li></ul>
+      </article>
+      <article class="card plan plan--main reveal" style="--d:.08s">
+        <p class="plan__badge">Подойдёт большинству</p>
+        <p class="plan__name">Standard</p>
+        <p class="plan__for">Клиника на&nbsp;3–6 кресел</p>
+        <p class="plan__price">29 900 ₸<small>/мес за&nbsp;филиал</small></p>
+        <ul><li>До 5 врачей</li><li>Администраторов сколько угодно</li><li>50 ГБ под снимки</li></ul>
+      </article>
+      <article class="card plan reveal" style="--d:.16s">
+        <p class="plan__name">Professional</p>
+        <p class="plan__for">6–10 кресел или мини-сеть</p>
+        <p class="plan__price">49 900 ₸<small>/мес за&nbsp;филиал</small></p>
+        <ul><li>До 10 врачей</li><li>Несколько филиалов</li><li>100 ГБ под снимки</li></ul>
+      </article>
+    </div>
+    <p class="plans__note reveal">Если платить за&nbsp;год, выйдет на&nbsp;20% дешевле. Тариф можно понизить в&nbsp;любой момент. Пилотам первые полгода за&nbsp;полцены, а&nbsp;потом цена не&nbsp;растёт два&nbsp;года.</p>
+  </div>
+</section>
+
+<!-- ============ ПИЛОТ ============ -->
+<section id="pilot" class="section">
+  <div class="wrap">
+    <div class="panel panel--teal pilot">
+      <div class="reveal">
+        <span class="tag">Ищем пилотов</span>
+        <h2 class="h-xl h-xl--light">Хотите быть среди первых?</h2>
+        <p class="lead lead--light">Ищем шесть частных клиник в&nbsp;Алматы и&nbsp;Астане. Нужны те, кто устал от&nbsp;путаницы в&nbsp;записи и&nbsp;кассе и&nbsp;готов прямо говорить нам, что&nbsp;неудобно. Взамен хорошая цена и&nbsp;внимание, которого у&nbsp;больших систем не&nbsp;допросишься.</p>
+        <a href="#apply" class="btn btn--light btn--lg">Оставить заявку</a>
+        <p class="pilot__hint">Ответим в&nbsp;тот же&nbsp;рабочий день и&nbsp;договоримся о&nbsp;демо на&nbsp;полчаса.</p>
+      </div>
+      <ul class="pilot__list reveal" style="--d:.12s">
+        <li><b>−50%</b><span>первые полгода. Потом ваша цена не&nbsp;меняется два&nbsp;года</span></li>
+        <li><b>0 ₸</b><span>за&nbsp;перенос базы и&nbsp;будущих записей. Всё сделаем сами</span></li>
+        <li><b>1 час</b><span>максимум ждёте ответа в&nbsp;рабочее время. Серьёзные ошибки чиним за&nbsp;день</span></li>
+        <li><b>ИИ</b><span>попробуете раньше всех</span></li>
+        <li><b>Ваше слово</b><span>что&nbsp;делать дальше, решаем вместе с&nbsp;вами</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗАЯВКА ============ -->
+<section id="apply" class="section">
+  <div class="wrap">
+    <div class="apply">
+      <div class="apply__intro reveal">
+        <span class="kicker">Заявка на&nbsp;пилот</span>
+        <h2 class="h-xl">Станьте одной из&nbsp;первых клиник Tisi</h2>
+        <p class="lead">Оставьте контакты и&nbsp;пару слов о&nbsp;клинике. Перезвоним в&nbsp;тот&nbsp;же рабочий день, покажем программу на&nbsp;ваших задачах и&nbsp;честно скажем, подойдёт&nbsp;ли она вам.</p>
+        <ul class="apply__points">
+          <li>Демо 30&nbsp;минут, онлайн или у&nbsp;вас в&nbsp;клинике</li>
+          <li>Ни к&nbsp;чему не&nbsp;обязывает</li>
+          <li>Номер не&nbsp;передаём третьим лицам и&nbsp;не&nbsp;спамим</li>
+        </ul>
+      </div>
+
+      <form class="apply__form reveal" id="apply-form" action="https://formsubmit.co/amina.beyneu@gmail.com" method="POST" novalidate style="--d:.1s">
+        <input type="hidden" name="_subject" value="Новая заявка на пилот Tisi">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="apply__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="field">
+          <label for="f-name">Как к&nbsp;вам обращаться</label>
+          <input id="f-name" name="Имя" type="text" autocomplete="name" placeholder="Айгерим" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Телефон или WhatsApp</label>
+          <input id="f-phone" name="Телефон" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (7__) ___-__-__" required>
+        </div>
+        <div class="field">
+          <label for="f-clinic">Клиника</label>
+          <input id="f-clinic" name="Клиника" type="text" autocomplete="organization" placeholder="Название" required>
+        </div>
+        <div class="field">
+          <label for="f-city">Город</label>
+          <select id="f-city" name="Город">
+            <option>Алматы</option><option>Астана</option><option>Шымкент</option><option>Другой город</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-chairs">Сколько кресел</label>
+          <select id="f-chairs" name="Кресел">
+            <option>1</option><option selected>2–3</option><option>4–6</option><option>7 и больше</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-now">Чем сейчас ведёте запись</label>
+          <select id="f-now" name="Сейчас ведут запись в">
+            <option>Тетрадь, журнал</option><option>Excel, таблица</option><option>Другая программа</option><option>WhatsApp и память</option>
+          </select>
+        </div>
+        <div class="field field--wide">
+          <label for="f-msg">Что сейчас больше всего мешает <span>(необязательно)</span></label>
+          <textarea id="f-msg" name="Комментарий" rows="3" placeholder="Например: путаемся в записи, не видно долгов, снимки в разных папках"></textarea>
+        </div>
+        <label class="consent field--wide"><input type="checkbox" name="Согласие" value="да" required> <span>Согласен на&nbsp;обработку контактов, чтобы со&nbsp;мной связались по&nbsp;заявке</span></label>
+
+        <div class="apply__foot field--wide">
+          <button type="submit" class="btn btn--dark btn--lg">Отправить заявку</button>
+          <p class="apply__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <div class="apply__done" id="apply-done" hidden>
+        <div class="apply__check" aria-hidden="true">✓</div>
+        <h3>Заявка у&nbsp;нас</h3>
+        <p>Спасибо! Перезвоним в&nbsp;рабочее время сегодня или в&nbsp;ближайший рабочий день.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КАК НАЧАТЬ ============ -->
+<section id="start" class="section">
+  <div class="wrap">
+    <h2 class="h-xl h-center reveal">От&nbsp;заявки до&nbsp;работы примерно неделя</h2>
+    <ol class="steps">
+      <li class="reveal"><span class="num">(01)</span><div><b>Заявка</b><a href="#apply">2 минуты</a></div><p>Расскажите о&nbsp;клинике: сколько кресел и&nbsp;врачей, чем сейчас ведёте запись.</p></li>
+      <li class="reveal"><span class="num">(02)</span><div><b>Демо</b><a href="#product">30 минут</a></div><p>Покажем, как&nbsp;в&nbsp;Tisi проходит обычный день вашей клиники: звонок, приём, формула, оплата.</p></li>
+      <li class="reveal"><span class="num">(03)</span><div><b>Перенос данных</b><a href="#pilot">за наш счёт</a></div><p>Перенесём пациентов и&nbsp;записи из&nbsp;Excel, тетради или прошлой программы.</p></li>
+      <li class="reveal"><span class="num">(04)</span><div><b>Обучение</b><a href="#pilot">1 час</a></div><p>Час&nbsp;занятий с&nbsp;администраторами и&nbsp;врачами. Первую неделю можно параллельно работать и&nbsp;в&nbsp;старой программе.</p></li>
+      <li class="reveal"><span class="num">(05)</span><div><b>Работаете</b><a href="#pilot">мы рядом</a></div><p>Если что-то&nbsp;непонятно, пишите нам в&nbsp;WhatsApp. Раз&nbsp;в&nbsp;неделю созваниваемся с&nbsp;владельцем.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ВОПРОСЫ ============ -->
+<section id="faq" class="section">
+  <div class="wrap faq">
+    <h2 class="h-xl reveal">Частые вопросы</h2>
+    <div class="faq__list">
+      <details class="reveal"><summary>Персонал не&nbsp;освоит новую программу</summary><p>Мы&nbsp;делали интерфейс для&nbsp;администратора, у&nbsp;которого сто звонков в&nbsp;день: поиск с&nbsp;клавиатуры, запись в&nbsp;пару кликов, подсказки на&nbsp;экране. Обучение занимает час. Первую неделю можно работать параллельно в&nbsp;старой программе.</p></details>
+      <details class="reveal"><summary>Переносить базу долго и&nbsp;страшно</summary><p>Переносим мы&nbsp;сами и&nbsp;бесплатно: пациентов, телефоны, будущие записи. Из&nbsp;Excel, тетради или другой программы. Старая система остаётся, пока вы&nbsp;не&nbsp;убедитесь, что&nbsp;всё на&nbsp;месте.</p></details>
+      <details class="reveal"><summary>А&nbsp;если вы&nbsp;закроетесь или мы&nbsp;захотим уйти?</summary><p>Данные принадлежат клинике. Выгрузить всё можно в&nbsp;любой момент. Штрафов и&nbsp;«удержаний» за&nbsp;досрочный отказ у&nbsp;нас нет.</p></details>
+      <details class="reveal"><summary>Tisi заменит МЦС для лицензии?</summary><p>Пока нет, и&nbsp;скрывать это&nbsp;мы&nbsp;не&nbsp;будем. Документы на&nbsp;включение в&nbsp;перечень Минздрава готовим. А&nbsp;до&nbsp;тех пор Tisi работает рядом с&nbsp;вашей МЦС как&nbsp;программа для&nbsp;управления клиникой. Когда нас включат, доплачивать за&nbsp;переход не&nbsp;придётся.</p></details>
+      <details class="reveal"><summary>У&nbsp;нас уже есть программа. Зачем менять?</summary><p>Посчитайте, сколько вы&nbsp;платите на&nbsp;самом деле. У&nbsp;многих систем к&nbsp;базовой цене добавляются модули, каналы и&nbsp;доплаты за&nbsp;врачей. У&nbsp;нас всё входит в&nbsp;тариф. А&nbsp;формулу с&nbsp;историей на&nbsp;любую дату лучше один раз&nbsp;увидеть на&nbsp;демо.</p></details>
+      <details class="reveal"><summary>ИИ будет ставить диагнозы вместо врача?</summary><p>Нет. ИИ записывает за&nbsp;врача и&nbsp;подсказывает код, а&nbsp;решает и&nbsp;подписывает всегда врач. Без&nbsp;его подтверждения в&nbsp;медзапись ничего не&nbsp;попадёт. Снимки ИИ разбирать не&nbsp;будет, пока юристы не&nbsp;скажут, что&nbsp;это&nbsp;можно.</p></details>
+      <details class="reveal"><summary>Где хранятся данные пациентов?</summary><p>В&nbsp;облаке, с&nbsp;резервными копиями. Все действия сотрудников записываются. У&nbsp;каждого свой доступ: врач видит своих пациентов и&nbsp;свои цифры, администратор видит расписание и&nbsp;кассу.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ФИНАЛЬНЫЙ CTA ============ -->
+<section class="section section--blue final">
+  <div class="wrap community">
+    <h2 class="h-xxl h-left reveal">Пусть всё будет<br>на&nbsp;своих<br>местах</h2>
+    <div class="reveal" style="--d:.1s">
+      <p class="muted">Записи, снимки, долги и&nbsp;диагнозы лежат там, где их&nbsp;ждёшь. Давайте начнём с&nbsp;демо на&nbsp;полчаса, покажем Tisi на&nbsp;примере вашей клиники.</p>
+      <a href="#apply" class="btn btn--dark btn--lg">Записаться на&nbsp;демо</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ ПОДВАЛ ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a href="#top" class="logo logo--light">
+          <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3C5 3 3 5 3 8c0 2.2.9 3.5 1.5 5.2.6 1.8.8 3.8 1.4 5.6.4 1.3 1 2.2 1.9 2.2 1.2 0 1.5-1.6 1.8-3.2.3-1.5.6-3 2.4-3s2.1 1.5 2.4 3c.3 1.6.6 3.2 1.8 3.2.9 0 1.5-.9 1.9-2.2.6-1.8.8-3.8 1.4-5.6C20.1 11.5 21 10.2 21 8c0-3-2-5-4.5-5-1.9 0-3 1-4.5 1S9.4 3 7.5 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          Tisi
+        </a>
+        <p class="footer__about">Программа для&nbsp;стоматологии: запись, зубная формула, медкарта и&nbsp;касса в&nbsp;одном месте.</p>
+      </div>
+      <div><p class="footer__head">Продукт</p><a href="#product">Как работает</a><a href="#chart">Зубная формула</a><a href="#pricing">Цены</a></div>
+      <div><p class="footer__head">Клиникам</p><a href="#pilot">Пилот</a><a href="#apply">Оставить заявку</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a></div>
+      <div><p class="footer__head">Связь</p><a href="mailto:hello@tisi.kz">hello@tisi.kz</a></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Tisi</span><a href="#top">Наверх ↑</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
