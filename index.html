@@ -458,47 +458,44 @@
         </ul>
       </div>
 
-      <form class="apply__form reveal" id="apply-form" action="https://formsubmit.co/amina.beyneu@gmail.com" method="POST" novalidate style="--d:.1s">
-        <input type="hidden" name="_subject" value="Новая заявка на пилот Tisi">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" class="apply__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <form class="apply__form reveal" id="apply-form" action="send.php" method="POST" novalidate style="--d:.1s">
+        <input type="text" name="website" class="apply__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <div class="field">
           <label for="f-name">Как к&nbsp;вам обращаться</label>
-          <input id="f-name" name="Имя" type="text" autocomplete="name" placeholder="Айгерим" required>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Айгерим" required>
         </div>
         <div class="field">
           <label for="f-phone">Телефон или WhatsApp</label>
-          <input id="f-phone" name="Телефон" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (7__) ___-__-__" required>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (7__) ___-__-__" required>
         </div>
         <div class="field">
           <label for="f-clinic">Клиника</label>
-          <input id="f-clinic" name="Клиника" type="text" autocomplete="organization" placeholder="Название" required>
+          <input id="f-clinic" name="clinic" type="text" autocomplete="organization" placeholder="Название" required>
         </div>
         <div class="field">
           <label for="f-city">Город</label>
-          <select id="f-city" name="Город">
+          <select id="f-city" name="city">
             <option>Алматы</option><option>Астана</option><option>Шымкент</option><option>Другой город</option>
           </select>
         </div>
         <div class="field">
           <label for="f-chairs">Сколько кресел</label>
-          <select id="f-chairs" name="Кресел">
+          <select id="f-chairs" name="chairs">
             <option>1</option><option selected>2–3</option><option>4–6</option><option>7 и больше</option>
           </select>
         </div>
         <div class="field">
           <label for="f-now">Чем сейчас ведёте запись</label>
-          <select id="f-now" name="Сейчас ведут запись в">
+          <select id="f-now" name="current">
             <option>Тетрадь, журнал</option><option>Excel, таблица</option><option>Другая программа</option><option>WhatsApp и память</option>
           </select>
         </div>
         <div class="field field--wide">
           <label for="f-msg">Что сейчас больше всего мешает <span>(необязательно)</span></label>
-          <textarea id="f-msg" name="Комментарий" rows="3" placeholder="Например: путаемся в записи, не видно долгов, снимки в разных папках"></textarea>
+          <textarea id="f-msg" name="message" rows="3" placeholder="Например: путаемся в записи, не видно долгов, снимки в разных папках"></textarea>
         </div>
-        <label class="consent field--wide"><input type="checkbox" name="Согласие" value="да" required> <span>Согласен на&nbsp;обработку контактов, чтобы со&nbsp;мной связались по&nbsp;заявке</span></label>
+        <label class="consent field--wide"><input type="checkbox" name="consent" value="да" required> <span>Согласен на&nbsp;обработку контактов, чтобы со&nbsp;мной связались по&nbsp;заявке</span></label>
 
         <div class="apply__foot field--wide">
           <button type="submit" class="btn btn--dark btn--lg">Отправить заявку</button>

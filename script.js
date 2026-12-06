@@ -27,7 +27,7 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 })
 document.querySelectorAll('.reveal, .bars').forEach((el) => io.observe(el))
 
-// ---------- форма заявки (FormSubmit → почта) ----------
+// ---------- форма заявки (send.php → почта) ----------
 ;(() => {
   const form = document.getElementById('apply-form')
   if (!form) return
@@ -74,20 +74,20 @@ document.querySelectorAll('.reveal, .bars').forEach((el) => io.observe(el))
       firstBad.focus()
       return
     }
-    if (form._honey.value) return
+    if (form.website.value) return
 
     btn.disabled = true
     setStatus('Отправляем…')
     try {
-      const data = Object.fromEntries(new FormData(form))
-      data['Страница'] = location.href
-      const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      const data = new FormData(form)
+      data.append('page', location.href)
+      const res = await fetch(form.getAttribute('action'), {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(data),
+        headers: { Accept: 'application/json' },
+        body: data,
       })
       const json = await res.json().catch(() => ({}))
-      if (!res.ok || String(json.success) === 'false') throw new Error(json.message || res.status)
+      if (!res.ok || !json.ok) throw new Error(json.message || res.status)
       form.hidden = true
       done.hidden = false
       done.scrollIntoView({ behavior: 'smooth', block: 'center' })

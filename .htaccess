@@ -1,0 +1,5 @@
+# Закрыть служебные файлы от просмотра из браузера
+<FilesMatch "^(config|config\.example)\.php$|\.(md|csv)$|^\.git">
+  Require all denied
+</FilesMatch>
+Options -Indexes
